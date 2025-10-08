@@ -204,12 +204,12 @@
         height: 14.375rem;
         top: 5rem;
         left: 1.25rem;
-        background-image: url('../../img/svg/dots-1.svg');
+        background-image: url('/svg/dots-1.svg');
     }
 
     .swiper-slide:nth-child(2)::after {
 
-        background-image: url('../../img/svg/dots-2.svg');
+        background-image: url('/svg/dots-2.svg');
         top: 3.875rem;
         left: 10.9375rem;
         width: 12.5rem;
@@ -220,7 +220,7 @@
         top: -10rem;
         left: 2.1875rem;
         
-        background-image: url('../../img/svg/dots-3.svg');
+        background-image: url('/svg/dots-3.svg');
     }
 
     .swiper-slide:nth-child(4)::after {
@@ -228,7 +228,7 @@
         height: 18.75rem;
         top: -4rem;
         left: 14.375rem;
-        background-image: url('../../img/svg/dots-4.svg');
+        background-image: url('/svg/dots-4.svg');
     }
 
     .swiper-slide:nth-child(5)::after {
@@ -236,7 +236,7 @@
         height: 15.625rem;
         top: 4.0625rem;
         left: 2.9375rem;
-        background-image: url('../../img/svg/dots-5.svg');
+        background-image: url('/svg/dots-5.svg');
     }
 }
 
