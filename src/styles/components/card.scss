@@ -71,6 +71,16 @@
     margin: 0 auto;
     overflow: visible;
 
+    @media (min-width: 768px) {
+        max-width: 28rem;
+        padding: 2.2rem 1.3rem 2.2rem;
+    }
+
+    @media (min-width: 1024px) {
+        max-width: 25rem;
+        padding: 2rem 1.2rem 2rem;
+    }
+
     @media (min-width: 80rem) {
         width: 17.875rem;
         flex-direction: row;
@@ -87,7 +97,7 @@
     right: -1.9375rem;
     width: 3.75rem;
     height: 3.75rem;
-    background-image: url('/src/img/svg/vector.svg');
+    background-image: url('../../img/svg/Vector.svg');
     background-size: 100% 100%;
     background-repeat: no-repeat;
 }
@@ -112,6 +122,18 @@
     vertical-align: middle;
     font-weight: 700;
     color: #ffffff;
+
+    @media (min-width: 768px) {
+        width: 4.2rem;
+        height: 4.2rem;
+        font-size: 2.5rem;
+    }
+
+    @media (min-width: 1024px) {
+        width: 3.8rem;
+        height: 3.8rem;
+        font-size: 2.2rem;
+    }
 
     @media (min-width: 80rem) {
         width: 3.1875rem;
@@ -139,8 +161,17 @@
     text-align: center;
     color: #ffffff;
 
+    @media (min-width: 768px) {
+        font-size: 1rem;
+    }
+
+    @media (min-width: 1024px) {
+        font-size: 1.1rem;
+    }
+
     @media (min-width: 80rem) {
         text-align: left;
+        font-size: 0.875rem;
     }
 }
 
