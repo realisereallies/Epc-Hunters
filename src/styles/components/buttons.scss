@@ -1,0 +1,32 @@
+.info-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 16px 80px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: 'Actay', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    border-radius: 50px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.info-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    opacity: 0.5;
+}
+
+.info-btn:active {
+    transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+    .info-btn {
+        padding: 14px 60px;
+        font-size: 16px;
+    }
+}
